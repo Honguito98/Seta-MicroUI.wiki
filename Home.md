@@ -1,1 +1,1 @@
-Welcome to the Seta-MicroUI wiki!
+Welcome to the Seta MicroUI wiki!
