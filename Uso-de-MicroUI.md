@@ -25,6 +25,9 @@ Antes de explicar el uso de **MicroUI** se debe tomar en cuenta los siguientes c
 	
 	@Override
 	public void create () {
+		skin = new TextureAtlas("atlas.txt"); /* Load textures */
+		ui = new MicroUI(skin); /* 'send' these textures to MicroUI instance */
+	
 		pauseP = new ButtonProperties();
 				pauseP.posX = 120;
 				pauseP.posY = 50;
@@ -64,9 +67,14 @@ Antes de explicar el uso de **MicroUI** se debe tomar en cuenta los siguientes c
 				wdp.titleBarTexture = "sbar";
 				wdp.bounding.height = 800;
 				wdp.bounding.width  = 1280;
-
+			
+			/* WindowProperties, window name */
 			ui.createWindow(wdp, "hello");
-			ui.openWindow("hello");
+	
+			/* Once created our window, need open this window to show */
+			/* The order of '.openWindow' must be after '.createWindow', doesn't */
+			/* matter if .openWindow goes before or after '.create*' element *
+			ui.openWindow("hello"); 
 			ui.getWindow("hello").createButton(pauseP, "pause");
 			ui.getWindow("hello").createButton(stopP, "stop");
 			ui.getWindow("hello").createButton(prevP, "prev");
