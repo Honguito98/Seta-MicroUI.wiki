@@ -108,3 +108,6 @@ Para crear ventanas:<br></br>
 
 Para obtener la acción de un botón:<br></br>
 `ui.getButtonPress("nombreDeLaVentana", "nombreDelBotón");`
+
+Para personalizar nuestras ventanas, en la siguiente sección encontrará información detallada:
+[Personalizando Ventanas] (Personalización)
