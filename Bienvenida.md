@@ -2,8 +2,10 @@
 
 Aquí encontrará toda la documentación relacionada a su uso tanto para la rutina **MicroUI** como el editor.
 
+## MicroUI
 * [Usando MicroUI de la manera directa] (Uso-de-MicroUI)
  * Crear elementos para la interfaz
+ * Personalización
  * Asignar un ícono en la barra de títulos
 
 * Usando MicroUI junto con MicroUI Editor
@@ -12,3 +14,5 @@ Aquí encontrará toda la documentación relacionada a su uso tanto para la ruti
  * Importando el archivo a MicroUI y ejecutar
 
 * Administración de ventanas
+
+## MicroUI Editor
