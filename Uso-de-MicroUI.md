@@ -84,20 +84,25 @@ Antes de explicar el uso de **MicroUI** se debe tomar en cuenta los siguientes c
 	 }
 	@Override
 	public void render () {
-	sb.begin();
-		ui.begin();
-	sb.end();
+		sb.begin();
+			ui.begin();
+		sb.end();
 	
-	if (ui.isActive("hello")) { /* is active this window? */
+		if (ui.isActive("hello")) { /* is active this window? */
 	
-		if (ui.getButtonPress("hello", "pause")) System.out.println("'pause' button pressed");
-		if (ui.getButtonPress("hello", "stop"));
-		if (ui.getButtonPress("hello", "prev"));
-		if (ui.getButtonPress("hello", "next"));
-		if (ui.getButtonPress("hello", "menu"));
+			if (ui.getButtonPress("hello", "pause")) System.out.println("'pause' button pressed");
+			if (ui.getButtonPress("hello", "stop"));
+			if (ui.getButtonPress("hello", "prev"));
+			if (ui.getButtonPress("hello", "next"));
+			if (ui.getButtonPress("hello", "menu"));
+		}
+	
+		ui.end();
 	}
-	
-	ui.end();
+
+
+## Resumen
+
 Para crear ventanas:<br></br>
 `ui.createWindow(WindowProperties, "nombreDeLaVentana");`
 
