@@ -5,7 +5,7 @@ Aquí encontrará toda la documentación relacionada a su uso tanto para la ruti
 ## MicroUI
 * [Usando MicroUI de la manera directa] (Uso-de-MicroUI)
  * Crear elementos para la interfaz
- * Personalización
+ * [Personalizar elementos y ventanas] (Personalización)
  * Asignar un ícono en la barra de títulos
 
 * Usando MicroUI junto con MicroUI Editor
